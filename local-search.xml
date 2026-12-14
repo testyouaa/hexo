@@ -8,9 +8,23 @@
     <link href="/2026/12/14/%E5%9C%A8%E7%89%A9%E7%90%86%E6%9C%BA%E4%B8%8A%E5%AE%89%E8%A3%85mint%E7%B3%BB%E7%BB%9F/"/>
     <url>/2026/12/14/%E5%9C%A8%E7%89%A9%E7%90%86%E6%9C%BA%E4%B8%8A%E5%AE%89%E8%A3%85mint%E7%B3%BB%E7%BB%9F/</url>
     
-    <content type="html"><![CDATA[]]></content>
+    <content type="html"><![CDATA[<h1 id="在物理机上安装Mint系统"><a href="#在物理机上安装Mint系统" class="headerlink" title="在物理机上安装Mint系统"></a>在物理机上安装Mint系统</h1><h2 id="在虚拟机上玩Linux不过瘾了"><a href="#在虚拟机上玩Linux不过瘾了" class="headerlink" title="在虚拟机上玩Linux不过瘾了"></a>在虚拟机上玩Linux不过瘾了</h2><p>这之前一个月一直在vmware上捣鼓各种版本的虚拟机，也借linux教材回家看，看书还是太枯燥了，日常使用也用不着那么多的命令，所以新鲜了一阵子的Bash命令行后兴趣也消退了，还是玩图形界面吧。<br>基于以下理由我在物理机上安装Mint系统：</p><ol><li>在虚拟机上大部分时间是够用的，偶尔会因为主机休眠而导致的虚拟机卡顿输入不流畅，用着不大爽在虚拟机上面，这一阵子的练手基本日常操作都可以在mint上面正常用了。</li><li>而且现在新版本的系统各种驱动和输入法等都可以直接用了，我用的<strong>Linux Mint 22.3 - Xfce 64-bit</strong>版本，不像前些年光安装个输入法就能劝退。 </li><li>需要的系统资源比较低，不挑硬件配置。</li><li>大不了重新安装，我还保留着windows系统，只是在一个物理硬盘上开辟了一个100G的分区出来。</li><li>现在安装实在太简单了，用个U盘自动就装上了。</li><li>我还是喜欢捣鼓各种东西的过程吧哈哈。装系统玩成分也不少。</li></ol><h2 id="安装常用的软件"><a href="#安装常用的软件" class="headerlink" title="安装常用的软件"></a>安装常用的软件</h2><p>首先从腾讯网站下载微信，用apt很快安装上，很简单，装上geany和vscode，浏览器用firefox够用了，原生的浏览器也挺好用，只是这些年让chrome给抢走了风头。现在大部分人就是一个微信和一个浏览器了，就像在手机上主要就用一个微信就够了，微信的小程序生态偶尔应急。</p><h2 id="安装Hexo和Obsidian"><a href="#安装Hexo和Obsidian" class="headerlink" title="安装Hexo和Obsidian"></a>安装Hexo和Obsidian</h2><p>安装Hexo，因为我这个博客就是用hexo搭建的这个只能装了，在Hexo主页跟着命令行走也很容易，同时下载node.js也是跟着输入命令就行了。现在我才发现原来linux系统的各种软件都是有安装教程的，之前在windows里习惯双击安装跑到linux里面很不习惯，也没有兴趣去看安装文档，现在用了一段时间发现也挺好用的。就像一个人刚开始用windows时候一样也是要学习并习惯exe文件的使用。  </p><p>也到Obsidian官网去下载记事本，这个竟然是直接使用的绿色软件。。。，下载后修改下文件权限为可执行就可以直接使用了，linux里竟然也有绿色免安装的软件，自己孤陋寡闻了。最近也在学习使用Obsidian软件，反正听说很好用，但我还在适应，用Github进行同步倒是简单，只是它的软件界面和功能还没有适应。</p><h2 id="mint的使用感受"><a href="#mint的使用感受" class="headerlink" title="mint的使用感受"></a>mint的使用感受</h2><p>昨天安装的物理机，在虚拟机上已经用了一个月了，谈谈使用感受：</p><ol><li>界面比较朴素，基本就是素的，我还没找到好看的主题，不过我就是喜欢这种素的界面，我一般用暗黑主题。</li><li>开箱直接用，输入法也是在开机欢迎界面里面有指导你去安装输入法，跟着步骤点两下自动安装切换中文输入法就OK了。</li><li>操作习惯和windows基本一样，开始菜单也是一样组织的。</li><li>一天就能适应上手，不存在切换过来的困难。</li><li>在我物理机上各种声卡显卡都可以正常使用，很好用。看看长期使用怎么样了</li></ol>]]></content>
     
     
+    <categories>
+      
+      <category>技术</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>Hexo</tag>
+      
+      <tag>Mint</tag>
+      
+    </tags>
     
   </entry>
   
