@@ -29,15 +29,6 @@
   </url>
   
   <url>
-    <loc>https://blog.505899.xyz/categories/index.html</loc>
-    
-    <lastmod>2026-12-14</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.505899.xyz/about/index.html</loc>
     
     <lastmod>2026-12-14</lastmod>
@@ -47,7 +38,7 @@
   </url>
   
   <url>
-    <loc>https://blog.505899.xyz/2026/10/23/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95/</loc>
+    <loc>https://blog.505899.xyz/categories/index.html</loc>
     
     <lastmod>2026-12-14</lastmod>
     
@@ -65,7 +56,7 @@
   </url>
   
   <url>
-    <loc>https://blog.505899.xyz/2026/10/23/%E7%BB%91%E5%AE%9A%E5%9F%9F%E5%90%8D/</loc>
+    <loc>https://blog.505899.xyz/2026/10/23/%E7%81%B5%E5%B2%A9%E5%AF%BA%E6%B8%B8%E7%8E%A9%E8%AE%B0/</loc>
     
     <lastmod>2026-12-14</lastmod>
     
@@ -74,7 +65,16 @@
   </url>
   
   <url>
-    <loc>https://blog.505899.xyz/2026/10/23/%E7%81%B5%E5%B2%A9%E5%AF%BA%E6%B8%B8%E7%8E%A9%E8%AE%B0/</loc>
+    <loc>https://blog.505899.xyz/2026/10/23/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA%E8%AE%B0%E5%BD%95/</loc>
+    
+    <lastmod>2026-12-14</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.505899.xyz/2026/10/23/%E7%BB%91%E5%AE%9A%E5%9F%9F%E5%90%8D/</loc>
     
     <lastmod>2026-12-14</lastmod>
     
@@ -209,13 +209,6 @@
 
   
   <url>
-    <loc>https://blog.505899.xyz/tags/Hexo%E5%BB%BA%E7%AB%99/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://blog.505899.xyz/tags/Hexo/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -231,6 +224,13 @@
   
   <url>
     <loc>https://blog.505899.xyz/tags/%E6%97%85%E6%B8%B8/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://blog.505899.xyz/tags/Hexo%E5%BB%BA%E7%AB%99/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -351,6 +351,13 @@
   </url>
   
   <url>
+    <loc>https://blog.505899.xyz/categories/%E7%94%9F%E6%B4%BB%E6%97%85%E6%B8%B8/%E6%8F%90%E5%89%8D%E9%80%80%E4%BC%91/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://blog.505899.xyz/categories/%E7%94%9F%E6%B4%BB/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -359,13 +366,6 @@
   
   <url>
     <loc>https://blog.505899.xyz/categories/%E6%8F%90%E5%89%8D%E9%80%80%E4%BC%91/</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://blog.505899.xyz/categories/%E7%94%9F%E6%B4%BB%E6%97%85%E6%B8%B8/%E6%8F%90%E5%89%8D%E9%80%80%E4%BC%91/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
